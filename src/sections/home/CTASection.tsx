@@ -20,7 +20,7 @@ const CTASection: React.FC = () => {
                 <View style={styles.banner}>
                     <Text style={styles.heading}>Ready to transform your HR?</Text>
                     <Text style={styles.subtext}>
-                        Join companies that have automated their payroll and empowered their workforce with PeopleStack.
+                        Join companies that have automated their payroll and empowered their workforce with XpertCore.
                     </Text>
                     <View style={styles.btns}>
                         <Button

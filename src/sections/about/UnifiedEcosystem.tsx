@@ -20,9 +20,9 @@ const UnifiedEcosystem: React.FC = () => {
                     <View style={styles.imageCol}>
                         <View style={styles.imagePlaceholder}>
                             <View style={styles.personGroup}>
-                                <View style={[styles.person, { backgroundColor: "rgba(15,117,109,0.3)" }]} />
-                                <View style={[styles.person, { backgroundColor: "rgba(15,117,109,0.5)", marginLeft: -20, zIndex: 1 }]} />
-                                <View style={[styles.person, { backgroundColor: "rgba(15,117,109,0.7)", marginLeft: -20, zIndex: 2 }]} />
+                                <View style={[styles.person, { backgroundColor: "rgba(29,124,206,0.3)" }]} />
+                                <View style={[styles.person, { backgroundColor: "rgba(29,124,206,0.5)", marginLeft: -20, zIndex: 1 }]} />
+                                <View style={[styles.person, { backgroundColor: "rgba(29,124,206,0.7)", marginLeft: -20, zIndex: 2 }]} />
                             </View>
                             <View style={styles.meetingTable} />
                         </View>

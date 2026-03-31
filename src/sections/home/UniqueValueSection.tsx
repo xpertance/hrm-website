@@ -32,7 +32,7 @@ const UniqueValueSection: React.FC = () => {
     return (
         <Section background={Colors.background} paddingVertical={80} id="unique-value">
             <Container>
-                <Text style={styles.heading}>What Makes PeopleStack Different</Text>
+                <Text style={styles.heading}>What Makes XpertCore Different</Text>
                 <View style={styles.grid}>
                     {UVP_ITEMS.map((item, index) => (
                         <FeatureCard key={index} {...item} />

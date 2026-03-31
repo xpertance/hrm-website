@@ -37,7 +37,7 @@ const Navbar: React.FC = () => {
                     <View style={styles.logoIcon}>
                         <Text style={styles.logoIconText}>P</Text>
                     </View>
-                    <Text style={styles.logoText}>PeopleStack</Text>
+                    <Text style={styles.logoText}>XpertCore</Text>
                 </Pressable>
 
                 {/* Nav Links */}

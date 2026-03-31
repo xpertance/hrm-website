@@ -24,7 +24,7 @@ const BenefitsHero: React.FC = () => {
                         </Text>
 
                         <Text style={styles.subtitle}>
-                            Stop losing hours to manual data entry. PeopleStack automates your
+                            Stop losing hours to manual data entry. XpertCore automates your
                             back-office ecosystem so you can focus on building
                             high-performance teams.
                         </Text>
@@ -49,7 +49,7 @@ const BenefitsHero: React.FC = () => {
                                 <View style={styles.dotRow}>
                                     <View style={[styles.dot, { backgroundColor: "#EF4444" }]} />
                                     <View style={[styles.dot, { backgroundColor: "#F59E0B" }]} />
-                                    <View style={[styles.dot, { backgroundColor: "#10B981" }]} />
+                                    <View style={[styles.dot, { backgroundColor: "#1D7CCE" }]} />
                                 </View>
                             </View>
 
@@ -59,11 +59,11 @@ const BenefitsHero: React.FC = () => {
                                     <View style={[styles.dashBlock, { flex: 1, height: 24, backgroundColor: Colors.section }]} />
                                 </View>
                                 <View style={styles.dashRow}>
-                                    <View style={[styles.dashBlock, { flex: 1, height: 60, backgroundColor: "rgba(15,117,109,0.08)" }]} />
+                                    <View style={[styles.dashBlock, { flex: 1, height: 60, backgroundColor: "rgba(29,124,206,0.08)" }]} />
                                     <View style={[styles.dashBlock, { flex: 1, height: 60, backgroundColor: Colors.section }]} />
                                     <View style={[styles.dashBlock, { flex: 1, height: 60, backgroundColor: Colors.section }]} />
                                 </View>
-                                <View style={[styles.dashBlock, { height: 80, backgroundColor: "rgba(15,117,109,0.05)" }]} />
+                                <View style={[styles.dashBlock, { height: 80, backgroundColor: "rgba(29,124,206,0.05)" }]} />
                             </View>
 
                             <View style={styles.dashboardLabel}>
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
         flexDirection: "row",
         alignItems: "center",
         gap: 6,
-        backgroundColor: "#E8F5F3",
+        backgroundColor: "#E8F1FB",
         paddingVertical: 6,
         paddingHorizontal: 14,
         borderRadius: 20,

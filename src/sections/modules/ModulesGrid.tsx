@@ -65,7 +65,7 @@ const MODULES: ModuleItem[] = [
 ];
 
 const CATEGORY_COLORS: Record<string, string> = {
-    "Core HR": "#E8F5F3",
+    "Core HR": "#E8F1FB",
     Finance: "#E8F1FB",
     Operations: "#F0F4F8",
     Talent: "#FAF0E6",
@@ -127,7 +127,7 @@ const ModulesGrid: React.FC = () => {
         <Section background={Colors.background} paddingVertical={80} id="modules">
             <Container>
                 <View style={styles.gridHeader}>
-                    <Text style={styles.heading}>PeopleStack Modules</Text>
+                    <Text style={styles.heading}>XpertCore Modules</Text>
                     <Text style={styles.sub}>
                         Comprehensive tools designed for modern workforce management.
                     </Text>

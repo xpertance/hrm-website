@@ -109,7 +109,7 @@ const styles = StyleSheet.create({
         justifyContent: "flex-end",
         padding: 20,
         // @ts-ignore
-        background: "linear-gradient(135deg, #0F756D 0%, #1e3a5f 60%, #2d1f3f 100%)",
+        background: "linear-gradient(135deg, #1D7CCE 0%, #1e3a5f 60%, #2d1f3f 100%)",
     },
     imageOverlay: {
         backgroundColor: "rgba(255,255,255,0.12)",

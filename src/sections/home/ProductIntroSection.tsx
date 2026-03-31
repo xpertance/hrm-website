@@ -17,9 +17,9 @@ const ProductIntroSection: React.FC = () => {
         <Section background={Colors.background} paddingVertical={80}>
             <Container>
                 <View style={styles.centerCol}>
-                    <Text style={styles.heading}>What is PeopleStack?</Text>
+                    <Text style={styles.heading}>What is XpertCore?</Text>
                     <Text style={styles.desc}>
-                        PeopleStack is a modern workforce and HR management platform designed to simplify employee operations, payroll processes, and organizational visibility. We provide an intuitive system that unifies all your HR needs into one seamless experience.
+                        XpertCore is a modern workforce and HR management platform designed to simplify employee operations, payroll processes, and organizational visibility. We provide an intuitive system that unifies all your HR needs into one seamless experience.
                     </Text>
 
                     <View style={styles.bulletsGrid}>

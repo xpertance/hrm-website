@@ -36,7 +36,7 @@ const WhyChooseSection: React.FC = () => {
     return (
         <Section background={Colors.background} paddingVertical={80} id="why-choose">
             <Container>
-                <Text style={styles.heading}>Why choose PeopleStack?</Text>
+                <Text style={styles.heading}>Why choose XpertCore?</Text>
                 <Text style={styles.subtext}>
                     We provide a platform that scales with your growth. Focus on workforce efficiency and eliminate manual overhead with our automated suite.
                 </Text>
