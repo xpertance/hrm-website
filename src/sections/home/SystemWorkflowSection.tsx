@@ -32,7 +32,7 @@ const SystemWorkflowSection: React.FC = () => {
     return (
         <Section background={Colors.section} paddingVertical={80} id="workflow">
             <Container>
-                <Text style={styles.heading}>How PeopleStack Works</Text>
+                <Text style={styles.heading}>How XpertCore Works</Text>
                 <Text style={styles.subtext}>
                     A streamlined workflow ensuring complete efficiency and accuracy.
                 </Text>

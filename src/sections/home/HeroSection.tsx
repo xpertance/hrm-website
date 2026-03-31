@@ -29,11 +29,11 @@ const HeroSection: React.FC = () => {
                     {/* Left text */}
                     <View style={styles.heroLeft}>
                         <Text style={styles.heroHeadline}>
-                            PeopleStack{"\n"}
+                            XpertCore{"\n"}
                             <Text style={styles.heroHighlight}>Modern workforce & HR{"\n"}management platform</Text>
                         </Text>
                         <Text style={styles.heroSubtext}>
-                            Xpertance offers PeopleStack, a comprehensive platform designed to simplify employee operations, payroll processes, and organizational visibility. Manage your team with confidence and precision.
+                            Xpertance offers XpertCore, a comprehensive platform designed to simplify employee operations, payroll processes, and organizational visibility. Manage your team with confidence and precision.
                         </Text>
                         <View style={styles.heroBtns}>
                             <Button label="Get started" variant="primary" size="md" onPress={() => scrollToSection("features")} />
@@ -48,7 +48,7 @@ const HeroSection: React.FC = () => {
                                 <View style={styles.dotRow}>
                                     <View style={[styles.dot, { backgroundColor: "#EF4444" }]} />
                                     <View style={[styles.dot, { backgroundColor: "#F59E0B" }]} />
-                                    <View style={[styles.dot, { backgroundColor: "#22C55E" }]} />
+                                    <View style={[styles.dot, { backgroundColor: "#1D7CCE" }]} />
                                 </View>
                             </View>
                             <View style={styles.dashboardBody}>
@@ -59,7 +59,7 @@ const HeroSection: React.FC = () => {
                                 </View>
                                 <View style={styles.dashContent}>
                                     <View style={styles.dashCardRow}>
-                                        <View style={[styles.dashCard, { backgroundColor: "rgba(15,117,109,0.15)" }]} />
+                                        <View style={[styles.dashCard, { backgroundColor: "rgba(29,124,206,0.15)" }]} />
                                         <View style={[styles.dashCard, { backgroundColor: "rgba(100,116,139,0.12)" }]} />
                                     </View>
                                     <View style={styles.dashChart} />
@@ -189,7 +189,7 @@ const styles = StyleSheet.create({
     },
     dashChart: {
         height: 50,
-        backgroundColor: "rgba(15,117,109,0.2)",
+        backgroundColor: "rgba(29,124,206,0.2)",
         borderRadius: 6,
     },
     dashTable: {

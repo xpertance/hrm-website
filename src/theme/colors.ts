@@ -1,12 +1,12 @@
 export const Colors = {
-    primary: "#0F756D",
+    primary: "#1D7CCE",
     primaryDark: "#0F172A",
     secondary: "#64748B",
     background: "#FFFFFF",
     section: "#F1F5F9",
     muted: "#E2E8F0",
     accent: "#475569",
-    softPrimary: "rgba(15,117,109,0.1)",
+    softPrimary: "rgba(29,124,206,0.1)",
     softAccent: "rgba(148,163,184,0.2)",
     white: "#FFFFFF",
     black: "#000000",
@@ -14,5 +14,5 @@ export const Colors = {
     textPrimary: "#0F172A",
     textSecondary: "#475569",
     textMuted: "#64748B",
-    success: "#10B981",
+    success: "#1D7CCE",
 };

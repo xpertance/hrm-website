@@ -18,9 +18,9 @@ const TargetAudienceSection: React.FC = () => {
         <Section background={Colors.section} paddingVertical={80} id="audiences">
             <Container>
                 <View style={styles.header}>
-                    <Text style={styles.heading}>Who is PeopleStack for?</Text>
+                    <Text style={styles.heading}>Who is XpertCore for?</Text>
                     <Text style={styles.sub}>
-                        PeopleStack is designed to support various organizational structures and sizes with flexible, scalable tools.
+                        XpertCore is designed to support various organizational structures and sizes with flexible, scalable tools.
                     </Text>
                 </View>
 

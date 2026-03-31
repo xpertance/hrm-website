@@ -82,7 +82,7 @@ export const EmployeeManagement: React.FC = () => (
                             <View style={styles.dotRow}>
                                 <View style={[styles.dot, { backgroundColor: "#EF4444" }]} />
                                 <View style={[styles.dot, { backgroundColor: "#F59E0B" }]} />
-                                <View style={[styles.dot, { backgroundColor: "#10B981" }]} />
+                                <View style={[styles.dot, { backgroundColor: "#1D7CCE" }]} />
                             </View>
                         </View>
                         <View style={styles.dashBody}>
@@ -92,7 +92,7 @@ export const EmployeeManagement: React.FC = () => (
                                         key={i}
                                         style={[
                                             styles.sidebarItem,
-                                            i === 1 && { backgroundColor: "rgba(15,117,109,0.15)" },
+                                            i === 1 && { backgroundColor: "rgba(29,124,206,0.15)" },
                                         ]}
                                     />
                                 ))}
@@ -222,7 +222,7 @@ export const AttendanceLeave: React.FC = () => (
                         <View style={styles.phoneNotch} />
                         <View style={styles.phoneBody}>
                             <View style={[styles.dashBlock, { height: 16, width: "50%", marginBottom: 12 }]} />
-                            <View style={[styles.dashBlock, { height: 40, marginBottom: 8, backgroundColor: "rgba(15,117,109,0.1)" }]} />
+                            <View style={[styles.dashBlock, { height: 40, marginBottom: 8, backgroundColor: "rgba(29,124,206,0.1)" }]} />
                             <View style={[styles.dashBlock, { height: 40, marginBottom: 8 }]} />
                             <View style={[styles.dashBlock, { height: 40, marginBottom: 8 }]} />
                             <View style={[styles.dashBlock, { height: 36, backgroundColor: Colors.primary, borderRadius: 8 }]} />

@@ -9,34 +9,34 @@ import { Spacing } from "../../theme/spacing";
 interface ComparisonRow {
     feature: string;
     manual: string;
-    peoplestack: string;
+    xpertcore: string;
 }
 
 const COMPARISON_DATA: ComparisonRow[] = [
     {
         feature: "Data management",
         manual: "Spreadsheets & paper",
-        peoplestack: "Unified cloud database",
+        xpertcore: "Unified cloud database",
     },
     {
         feature: "Calculation speed",
         manual: "2-3 business days",
-        peoplestack: "Instant (seconds)",
+        xpertcore: "Instant (seconds)",
     },
     {
         feature: "Tax compliance",
         manual: "Manual filing risks",
-        peoplestack: "Auto-calculated & filed",
+        xpertcore: "Auto-calculated & filed",
     },
     {
         feature: "Employee access",
         manual: "HR request required",
-        peoplestack: "24/7 mobile self-service",
+        xpertcore: "24/7 mobile self-service",
     },
     {
         feature: "Reporting",
         manual: "Delayed & static",
-        peoplestack: "Real-time visual analytics",
+        xpertcore: "Real-time visual analytics",
     },
 ];
 
@@ -46,7 +46,7 @@ const ComparisonTable: React.FC = () => {
             <Container>
                 <View style={styles.header}>
                     <Text style={styles.heading}>
-                        Manual HR vs. <Text style={styles.highlight}>PeopleStack</Text>
+                        Manual HR vs. <Text style={styles.highlight}>XpertCore</Text>
                     </Text>
                     <Text style={styles.subtitle}>
                         See how the switch to automation transforms your daily operations.
@@ -64,7 +64,7 @@ const ComparisonTable: React.FC = () => {
                         </View>
                         <View style={styles.colHR}>
                             <Text style={[styles.colHeaderText, { color: Colors.primary }]}>
-                                PeopleStack
+                                XpertCore
                             </Text>
                         </View>
                     </View>
@@ -87,7 +87,7 @@ const ComparisonTable: React.FC = () => {
                             <View style={styles.colHR}>
                                 <View style={styles.checkRow}>
                                     <Text style={styles.checkIcon}>✓</Text>
-                                    <Text style={styles.hrText}>{(row as any).peoplestack}</Text>
+                                    <Text style={styles.hrText}>{(row as any).xpertcore}</Text>
                                 </View>
                             </View>
                         </View>

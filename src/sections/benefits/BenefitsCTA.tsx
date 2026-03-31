@@ -15,7 +15,7 @@ const BenefitsCTA: React.FC = () => {
                     <Text style={styles.heading}>Ready to reclaim your time?</Text>
                     <Text style={styles.subtitle}>
                         Join companies that have automated their HR operations
-                        with PeopleStack.
+                        with XpertCore.
                     </Text>
                     <View style={styles.buttons}>
                         <Button

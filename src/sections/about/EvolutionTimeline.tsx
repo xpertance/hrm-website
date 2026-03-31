@@ -16,7 +16,7 @@ const TIMELINE_NODES = [
     {
         phase: "The pivot",
         title: "The integrated solution",
-        desc: "PeopleStack was born as the first truly unified platform where payroll and HR live in a single database, eliminating 90% of administrative overhead.",
+        desc: "XpertCore was born as the first truly unified platform where payroll and HR live in a single database, eliminating 90% of administrative overhead.",
         side: "left" as const,
         letter: "B",
     },
@@ -153,7 +153,7 @@ const styles = StyleSheet.create({
     circleHighlighted: {
         backgroundColor: Colors.primary,
         // @ts-ignore
-        boxShadow: "0 0 0 6px rgba(15,117,109,0.2)",
+        boxShadow: "0 0 0 6px rgba(29,124,206,0.2)",
     },
     circleLetter: {
         color: Colors.white,

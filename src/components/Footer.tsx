@@ -23,13 +23,13 @@ const Footer: React.FC = () => {
                             <View style={styles.logoIcon}>
                                 <Text style={styles.logoIconText}>P</Text>
                             </View>
-                            <Text style={styles.logoText}>PeopleStack</Text>
+                            <Text style={styles.logoText}>XpertCore</Text>
                         </Pressable>
                         <Text style={styles.brandDesc}>
-                            Xpertance offers PeopleStack, a modern workforce & HR management platform designed to simplify employee operations and payroll processes.
+                            Xpertance offers XpertCore, a modern workforce & HR management platform designed to simplify employee operations and payroll processes.
                         </Text>
                         <Text style={styles.tagline}>
-                            PeopleStack – Workforce & HR Management Platform
+                            XpertCore – Workforce & HR Management Platform
                         </Text>
                     </View>
 
@@ -60,7 +60,7 @@ const Footer: React.FC = () => {
                 {/* Bottom bar */}
                 <View style={styles.bottomBar}>
                     <Text style={styles.copyright}>
-                        © 2026 PeopleStack. All rights reserved.
+                        © 2026 XpertCore. All rights reserved.
                     </Text>
                     <View style={styles.bottomLinks}>
                         {["Privacy", "Terms", "Cookies"].map((item) => (
