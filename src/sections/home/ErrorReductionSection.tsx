@@ -1,9 +1,11 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, Text, StyleSheet, Image } from "react-native";
 import Section from "../../layout/Section";
 import Container from "../../layout/Container";
 import { Colors } from "../../theme/colors";
 import { Typography } from "../../theme/typography";
+
+import PayrollAccuracyImage from "../../assets/Payroll Accuracy.png";
 
 const STATS = [
     { value: "Accurate", label: "Tax compliance" },
@@ -15,24 +17,13 @@ const ErrorReductionSection: React.FC = () => {
         <Section background={Colors.background} paddingVertical={80} id="benefits">
             <Container>
                 <View style={styles.row}>
-                    {/* Left image placeholder */}
+                    {/* Left image */}
                     <View style={styles.imageCol}>
-                        <View style={styles.imagePlaceholder}>
-                            <View style={styles.chartLine1} />
-                            <View style={styles.chartLine2} />
-                            <View style={styles.chartLine3} />
-                            <View style={styles.dataOverlay}>
-                                <View style={styles.dataRow}>
-                                    <View style={[styles.dataBar, { width: "70%" }]} />
-                                </View>
-                                <View style={styles.dataRow}>
-                                    <View style={[styles.dataBar, { width: "85%" }]} />
-                                </View>
-                                <View style={styles.dataRow}>
-                                    <View style={[styles.dataBar, { width: "55%" }]} />
-                                </View>
-                            </View>
-                        </View>
+                        <Image 
+                            source={{ uri: PayrollAccuracyImage }} 
+                            style={styles.payrollImage} 
+                            resizeMode="contain" 
+                        />
                     </View>
 
                     {/* Right text */}
@@ -68,57 +59,12 @@ const styles = StyleSheet.create({
     imageCol: {
         flex: 1,
         alignItems: "center",
+        justifyContent: "center",
     },
-    imagePlaceholder: {
+    payrollImage: {
         width: "100%",
-        maxWidth: 420,
-        height: 300,
-        borderRadius: 16,
-        backgroundColor: Colors.section,
-        overflow: "hidden",
-        padding: 24,
-        justifyContent: "flex-end",
-        position: "relative",
-    },
-    chartLine1: {
-        position: "absolute",
-        top: 40,
-        left: 30,
-        right: 30,
-        height: 2,
-        backgroundColor: Colors.muted,
-    },
-    chartLine2: {
-        position: "absolute",
-        top: 90,
-        left: 30,
-        right: 30,
-        height: 2,
-        backgroundColor: Colors.muted,
-    },
-    chartLine3: {
-        position: "absolute",
-        top: 140,
-        left: 30,
-        right: 30,
-        height: 2,
-        backgroundColor: Colors.muted,
-    },
-    dataOverlay: {
-        backgroundColor: Colors.white,
-        borderRadius: 10,
-        padding: 16,
-        gap: 10,
-        // @ts-ignore
-        boxShadow: "0 2px 10px rgba(0,0,0,0.06)",
-    },
-    dataRow: {
-        height: 10,
-    },
-    dataBar: {
-        height: 10,
-        borderRadius: 5,
-        backgroundColor: Colors.softPrimary,
+        maxWidth: 500,
+        height: 380,
     },
     textCol: {
         flex: 1,
