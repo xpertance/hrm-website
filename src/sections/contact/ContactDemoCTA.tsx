@@ -9,7 +9,7 @@ import Button from "../../components/Button";
 
 const ContactDemoCTA: React.FC = () => {
     return (
-        <Section background={Colors.section} paddingVertical={60}>
+        <Section background={Colors.section} paddingVertical={60} id="contact">
             <Container>
                 <View style={styles.banner}>
                     {/* Icon */}

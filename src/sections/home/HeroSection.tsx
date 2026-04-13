@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { View, Text, StyleSheet } from "react-native";
 import Section from "../../layout/Section";
 import Container from "../../layout/Container";
@@ -8,11 +9,19 @@ import { Typography } from "../../theme/typography";
 import { Spacing } from "../../theme/spacing";
 
 const HeroSection: React.FC = () => {
+    const navigate = useNavigate();
     const scrollToSection = (id: string) => {
-        document.getElementById(id)?.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-        });
+        if (id === "contact") {
+            navigate("/contact");
+            window.scrollTo(0, 0);
+            return;
+        }
+        const element = document.getElementById(id);
+        if (element) {
+            const offset = 80; // Account for fixed navbar height
+            const top = element.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top, behavior: "smooth" });
+        }
     };
 
     return (
@@ -30,14 +39,13 @@ const HeroSection: React.FC = () => {
                     <View style={styles.heroLeft}>
                         <Text style={styles.heroHeadline}>
                             XpertCore{"\n"}
-                            <Text style={styles.heroHighlight}>Modern workforce & HR{"\n"}management platform</Text>
+                            <Text style={styles.heroHighlight}>Modern workforce & HR management platform</Text>
                         </Text>
                         <Text style={styles.heroSubtext}>
                             Xpertance offers XpertCore, a comprehensive platform designed to simplify employee operations, payroll processes, and organizational visibility. Manage your team with confidence and precision.
                         </Text>
                         <View style={styles.heroBtns}>
-                            <Button label="Get started" variant="primary" size="md" onPress={() => scrollToSection("features")} />
-                            <Button label="Book demo" variant="outline" size="md" onPress={() => scrollToSection("contact")} />
+                            <Button label="Book demo" variant="primary" size="md" onPress={() => scrollToSection("contact")} />
                         </View>
                     </View>
 

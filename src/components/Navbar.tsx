@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { View, Text, Pressable, StyleSheet } from "react-native";
+import { View, Text, Pressable, StyleSheet, Image } from "react-native";
 import { useNavigate, useLocation } from "react-router-dom";
 import { Colors } from "../theme/colors";
 import { Typography } from "../theme/typography";
@@ -34,10 +34,11 @@ const Navbar: React.FC = () => {
             <View style={styles.container}>
                 {/* Logo */}
                 <Pressable onPress={() => handleNav("/")} style={styles.logoContainer}>
-                    <View style={styles.logoIcon}>
-                        <Text style={styles.logoIconText}>P</Text>
-                    </View>
-                    <Text style={styles.logoText}>XpertCore</Text>
+                    <Image
+                        source={{ uri: "/XpertCore logo.svg" }}
+                        style={styles.logoImage}
+                        resizeMode="contain"
+                    />
                 </Pressable>
 
                 {/* Nav Links */}
@@ -82,31 +83,17 @@ const styles = StyleSheet.create({
         flexDirection: "row",
         alignItems: "center",
         justifyContent: "space-between",
-        height: 72,
+        height: 60,
     },
     logoContainer: {
         flexDirection: "row",
         alignItems: "center",
         gap: 10,
+        marginLeft: -15,
     },
-    logoIcon: {
-        width: 32,
-        height: 32,
-        borderRadius: 8,
-        backgroundColor: Colors.primary,
-        alignItems: "center",
-        justifyContent: "center",
-    },
-    logoIconText: {
-        color: Colors.white,
-        fontSize: 16,
-        fontWeight: "700",
-    },
-    logoText: {
-        ...Typography.h5,
-        color: Colors.primaryDark,
-        fontSize: 19,
-        fontWeight: "700",
+    logoImage: {
+        width: 550,
+        height: 170,
     },
     navLinks: {
         flexDirection: "row",
