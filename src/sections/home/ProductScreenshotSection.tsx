@@ -1,9 +1,13 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, Text, StyleSheet, Image } from "react-native";
 import Section from "../../layout/Section";
 import Container from "../../layout/Container";
 import { Colors } from "../../theme/colors";
 import { Typography } from "../../theme/typography";
+
+import PreviewScreen1 from "../../assets/PreviewScreen1.svg";
+import PreviewScreen2 from "../../assets/PreviewScreen2.svg";
+import PreviewScreen3 from "../../assets/PreviewScreen3.svg";
 
 const ProductScreenshotSection: React.FC = () => {
     return (
@@ -11,14 +15,14 @@ const ProductScreenshotSection: React.FC = () => {
             <Container>
                 <Text style={styles.heading}>Platform Preview</Text>
                 <View style={styles.grid}>
-                    <View style={styles.screenshotPlaceholder}>
-                        <Text style={styles.placeholderText}>Product Screenshot Coming Soon</Text>
+                    <View style={styles.screenshotCard}>
+                        <Image source={{ uri: PreviewScreen1 }} style={styles.screenshotImage} resizeMode="cover" />
                     </View>
-                    <View style={styles.screenshotPlaceholder}>
-                        <Text style={styles.placeholderText}>Product Screenshot Coming Soon</Text>
+                    <View style={styles.screenshotCard}>
+                        <Image source={{ uri: PreviewScreen2 }} style={styles.screenshotImage} resizeMode="cover" />
                     </View>
-                    <View style={styles.screenshotPlaceholder}>
-                        <Text style={styles.placeholderText}>Product Screenshot Coming Soon</Text>
+                    <View style={styles.screenshotCard}>
+                        <Image source={{ uri: PreviewScreen3 }} style={styles.screenshotImage} resizeMode="cover" />
                     </View>
                 </View>
             </Container>
@@ -39,25 +43,26 @@ const styles = StyleSheet.create({
         flexWrap: "wrap",
         gap: 24,
         justifyContent: "center",
+        alignItems: "flex-start",
     },
-    screenshotPlaceholder: {
+    screenshotCard: {
         flex: 1,
-        minWidth: 300,
-        height: 200,
+        minWidth: 320,
+        aspectRatio: 1440 / 680, // Mathematically crops out the top/bottom empty viewBox padded area
         backgroundColor: Colors.section,
         borderRadius: 16,
-        borderWidth: 2,
+        borderWidth: 1,
         borderColor: Colors.border,
-        borderStyle: "dashed",
-        alignItems: "center",
-        justifyContent: "center",
-        padding: 20,
+        overflow: "hidden",
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.1,
+        shadowRadius: 10,
+        elevation: 5,
     },
-    placeholderText: {
-        ...Typography.body,
-        color: Colors.textMuted,
-        textAlign: "center",
-        fontStyle: "italic",
+    screenshotImage: {
+        width: "100%",
+        height: "100%", // Covers the card
     },
 });
 
