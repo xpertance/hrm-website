@@ -5,6 +5,8 @@ import Container from "../../layout/Container";
 import { Colors } from "../../theme/colors";
 import { Typography } from "../../theme/typography";
 
+import ESSPortalImage from "../../assets/ESS Portal.png";
+
 const BULLETS = [
     "Download payslips in one click",
     "Seamless leave application workflow",
@@ -34,18 +36,13 @@ const ESSSection: React.FC = () => {
                         </View>
                     </View>
 
-                    {/* Right image placeholder */}
+                    {/* Right image */}
                     <View style={styles.imageCol}>
-                        <View style={styles.imagePlaceholder}>
-                            <View style={styles.imageOverlay}>
-                                <Text style={styles.overlayLabel}>Salary summary</Text>
-                                <View style={styles.overlayStat}>
-                                    <View style={[styles.overlayBar, { width: "80%" }]} />
-                                    <View style={[styles.overlayBar, { width: "60%" }]} />
-                                    <View style={[styles.overlayBar, { width: "90%" }]} />
-                                </View>
-                            </View>
-                        </View>
+                        <Image
+                            source={{ uri: ESSPortalImage }}
+                            style={styles.essImage}
+                            resizeMode="contain"
+                        />
                     </View>
                 </View>
             </Container>
@@ -98,40 +95,12 @@ const styles = StyleSheet.create({
     imageCol: {
         flex: 1,
         alignItems: "center",
+        justifyContent: "center",
     },
-    imagePlaceholder: {
+    essImage: {
         width: "100%",
-        maxWidth: 420,
-        height: 300,
-        borderRadius: 16,
-        backgroundColor: "#1a3a4f",
-        overflow: "hidden",
-        justifyContent: "flex-end",
-        padding: 20,
-        // @ts-ignore
-        background: "linear-gradient(135deg, #1D7CCE 0%, #1e3a5f 60%, #2d1f3f 100%)",
-    },
-    imageOverlay: {
-        backgroundColor: "rgba(255,255,255,0.12)",
-        borderRadius: 12,
-        padding: 16,
-        // @ts-ignore
-        backdropFilter: "blur(8px)",
-    },
-    overlayLabel: {
-        ...Typography.caption,
-        color: "rgba(255,255,255,0.8)",
-        fontSize: 10,
-        letterSpacing: 1.5,
-        marginBottom: 10,
-    },
-    overlayStat: {
-        gap: 8,
-    },
-    overlayBar: {
-        height: 8,
-        borderRadius: 4,
-        backgroundColor: "rgba(255,255,255,0.25)",
+        maxWidth: 500,
+        height: 380,
     },
 });
 
