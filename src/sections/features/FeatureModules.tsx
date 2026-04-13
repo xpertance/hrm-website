@@ -54,9 +54,7 @@ export const EmployeeManagement: React.FC = () => (
             <View style={styles.row}>
                 {/* Left — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 01</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Employee Management & Digital Records
                     </Text>
@@ -146,9 +144,7 @@ export const PayrollCompliance: React.FC = () => (
 
                 {/* Right — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 02</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Automated Payroll &{"\n"}Compliance
                     </Text>
@@ -194,9 +190,7 @@ export const AttendanceLeave: React.FC = () => (
             <View style={styles.row}>
                 {/* Left — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 03</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Attendance & Smart Leave{"\n"}Workflows
                     </Text>
@@ -261,9 +255,7 @@ export const ESSPortal: React.FC = () => (
 
                 {/* Right — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 04</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Employee Self-Service (ESS){"\n"}Portal
                     </Text>
@@ -312,9 +304,7 @@ export const FinanceLedgers: React.FC = () => (
             <View style={styles.row}>
                 {/* Left — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 05</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Finance, Expenses & Ledgers
                     </Text>
@@ -375,9 +365,7 @@ export const PerformanceReviews: React.FC = () => (
 
                 {/* Right — text */}
                 <View style={styles.half}>
-                    <View style={styles.moduleBadge}>
-                        <Text style={styles.moduleBadgeText}>Module 06</Text>
-                    </View>
+                    <View style={[styles.moduleBadge, { minHeight: 18 }]} />
                     <Text style={styles.moduleTitle}>
                         Performance & Talent Reviews
                     </Text>

@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { View, Text, Pressable, StyleSheet } from "react-native";
 import Container from "../../layout/Container";
 import Section from "../../layout/Section";
@@ -8,6 +9,21 @@ import { Spacing } from "../../theme/spacing";
 import Button from "../../components/Button";
 
 const BenefitsHero: React.FC = () => {
+    const navigate = useNavigate();
+    const scrollToSection = (id: string) => {
+        if (id === "contact") {
+            navigate("/contact");
+            window.scrollTo(0, 0);
+            return;
+        }
+        const element = document.getElementById(id);
+        if (element) {
+            const offset = 80;
+            const top = element.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top, behavior: "smooth" });
+        }
+    };
+
     return (
         <Section background={Colors.background} paddingVertical={60}>
             <Container>
@@ -32,11 +48,11 @@ const BenefitsHero: React.FC = () => {
                         <View style={styles.buttons}>
                             <Button
                                 label="Start free trial"
-                                onPress={() => { }}
+                                onPress={() => scrollToSection("contact")}
                                 variant="primary"
                                 size="lg"
                             />
-                            <Pressable style={styles.demoBtn}>
+                            <Pressable style={styles.demoBtn} onPress={() => scrollToSection("contact")}>
                                 <Text style={styles.demoBtnText}>Watch product demo</Text>
                             </Pressable>
                         </View>

@@ -9,7 +9,7 @@ import ProductScreenshotSection from "../sections/home/ProductScreenshotSection"
 import TrustedStrip from "../sections/home/TrustedStrip";
 import ESSSection from "../sections/home/ESSSection";
 import ErrorReductionSection from "../sections/home/ErrorReductionSection";
-import CTASection from "../sections/home/CTASection";
+import ContactDemoCTA from "../sections/contact/ContactDemoCTA";
 
 const Home: React.FC = () => {
     return (
@@ -23,7 +23,7 @@ const Home: React.FC = () => {
             <TrustedStrip />
             <ESSSection />
             <ErrorReductionSection />
-            <CTASection />
+            <ContactDemoCTA />
         </View>
     );
 };

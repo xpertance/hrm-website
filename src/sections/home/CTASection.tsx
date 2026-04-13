@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { View, Text, StyleSheet } from "react-native";
 import Section from "../../layout/Section";
 import Container from "../../layout/Container";
@@ -7,11 +8,19 @@ import { Colors } from "../../theme/colors";
 import { Typography } from "../../theme/typography";
 
 const CTASection: React.FC = () => {
+    const navigate = useNavigate();
     const scrollToSection = (id: string) => {
-        document.getElementById(id)?.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-        });
+        if (id === "contact") {
+            navigate("/contact");
+            window.scrollTo(0, 0);
+            return;
+        }
+        const element = document.getElementById(id);
+        if (element) {
+            const offset = 80;
+            const top = element.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top, behavior: "smooth" });
+        }
     };
 
     return (
